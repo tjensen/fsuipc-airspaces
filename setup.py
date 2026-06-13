@@ -24,12 +24,10 @@ setuptools.setup(
         "Environment :: Win32 (MS Windows)",
         "License :: OSI Approved :: MIT License",
         "Operating System :: Microsoft :: Windows",
-        "Programming Language :: Python :: 3.6",
-        "Programming Language :: Python :: 3.7",
-        "Programming Language :: Python :: 3.8",
+        "Programming Language :: Python :: 3.11",
         "Topic :: Games/Entertainment :: Simulation"
     ],
-    python_requires=">=3.6",
+    python_requires=">=3.11",
     install_requires=["fsuipc==1.5.0"],
     entry_points={
         "console_scripts": [
